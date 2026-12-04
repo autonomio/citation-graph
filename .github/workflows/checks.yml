@@ -1,0 +1,21 @@
+name: Checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync --locked --python 3.13
+      - run: uv run --locked pytest -q
+      - run: node --check citation_graph/web/app.js
+      - run: |
+          c++ -std=c++20 -O2 -pthread research/chronological.cpp -o /tmp/citation-chronological
+          c++ -std=c++20 -O2 -pthread research/historical.cpp -o /tmp/citation-historical

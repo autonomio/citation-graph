@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore citation trails in a reproducible snapshot of the Semantic Scholar Academic Graph.">
+  <title>Citation graph — Autonomio</title>
+  <link rel="preload" href="/assets/finlandica.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="https://autonom.io/">Autonomio</a>
+    <nav aria-label="Main navigation">
+      <a href="#explore" aria-current="page">Playground</a>
+      <a href="#rankings">Rankings</a>
+      <a href="/docs">API ↗</a>
+      <button id="theme" type="button" class="link">Light</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Citation graph</h1>
+        <p>Find highly cited papers and trace the work that builds on them.</p>
+      </div>
+      <dl class="snapshot">
+        <div><dt>Scholarly records</dt><dd id="papers-count">24.37M</dd></div>
+        <div><dt>Citation edges</dt><dd id="edges-count">59.46M</dd></div>
+        <div><dt>S2AG snapshot</dt><dd id="release-date">17 Nov 2026</dd></div>
+      </dl>
+    </section>
+
+    <section class="section wrap" id="explore" aria-labelledby="explore-title">
+      <div class="section-heading">
+        <h2 id="explore-title">Explore the graph</h2>
+        <a href="/api/v1/dataset" id="search-api">Search API ↗</a>
+      </div>
+      <form id="search" class="search">
+        <label class="search-title">Paper title
+          <input id="query" name="title" type="search" maxlength="160" placeholder="Search paper titles" value="Attention is all you need">
+        </label>
+        <label>Year
+          <input name="year" type="number" inputmode="numeric" min="1" max="3000" placeholder="Any year">
+        </label>
+        <label>Field
+          <select name="field">
+            <option value="">All fields</option>
+            <option>Biology</option><option>Chemistry</option><option>Computer Science</option>
+            <option>Economics</option><option>Mathematics</option><option>Medicine</option><option>Physics</option>
+          </select>
+        </label>
+        <button class="action" type="submit">Search <span aria-hidden="true">→</span></button>
+      </form>
+      <div class="examples" aria-label="Example searches">
+        <span>Try</span>
+        <button class="link" data-example="Protein measurement" type="button">Protein measurement</button>
+        <button class="link" data-example="Deep residual learning" type="button">Deep residual learning</button>
+        <button class="link" data-example="Random forests" type="button">Random forests</button>
+      </div>
+
+      <div class="explorer">
+        <div class="results">
+          <div class="panel-heading">
+            <h3>Papers</h3>
+            <span id="results-status" role="status"></span>
+          </div>
+          <div id="results" class="rows" aria-label="Search results"></div>
+        </div>
+
+        <div class="detail" id="detail">
+          <div class="panel-heading">
+            <h3>Selected paper</h3>
+            <a id="record-link" target="_blank" rel="noopener" hidden>Source ↗</a>
+          </div>
+          <p id="paper-title" class="paper-title">Select a paper to trace its citations.</p>
+          <p id="paper-meta" class="muted"></p>
+
+          <div id="paper-tools" hidden>
+            <div class="tabs" aria-label="Citation view">
+              <button id="tab-tiers" class="link selected" aria-pressed="true" type="button">Exact tiers</button>
+              <button id="tab-edges" class="link" aria-pressed="false" type="button">Direct links</button>
+            </div>
+            <form id="trace" class="trace">
+              <label>Direction
+                <select name="direction"><option value="citing">Citing papers</option><option value="cited">References</option></select>
+              </label>
+              <label class="tier-option">Depth
+                <select name="depth"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select>
+              </label>
+              <label class="tier-option">Before year
+                <input name="before" type="number" min="1" max="3000" placeholder="Any year">
+              </label>
+              <label class="check tier-option"><input name="chronological" type="checkbox"> Screen by year</label>
+              <button class="link" type="submit">Run <span aria-hidden="true">→</span></button>
+            </form>
+            <div class="figure-heading">
+              <p id="trace-status" role="status"></p>
+              <a id="trace-api" hidden>Result JSON ↗</a>
+            </div>
+            <ol id="tier-chart" aria-label="Record counts by shortest citation distance"></ol>
+            <div id="neighbors" class="rows" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="rankings" aria-labelledby="rankings-title">
+      <div class="section-heading">
+        <h2 id="rankings-title">Historical rankings</h2>
+        <a href="https://github.com/autonomio/citation-graph/tree/main/research">Methods ↗</a>
+      </div>
+      <p class="lede">Compare citation influence within title-word cohorts before 2022.</p>
+      <form id="ranking-form" class="ranking-controls">
+        <label>Title word
+          <select name="topic"><option>protein</option><option>vaccine</option></select>
+        </label>
+        <label>Tier
+          <select name="depth"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+        </label>
+      </form>
+      <p id="ranking-status" class="muted" role="status"></p>
+      <ol id="ranking-results" class="ranks"></ol>
+    </section>
+
+    <section class="section wrap sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Data and access</h2>
+      <p>Exact tiers count distinct records at their shortest distance in the sampled graph. Bibliographic metadata and citation links can contain upstream errors.</p>
+      <div class="source-links">
+        <a href="https://huggingface.co/datasets/Autonomio/citation-graph">Dataset and attribution ↗</a>
+        <a href="https://github.com/autonomio/citation-graph">Source code and examples ↗</a>
+        <a href="/openapi.json">OpenAPI ↗</a>
+        <button class="link" type="button" id="copy-mcp">Copy MCP endpoint</button>
+      </div>
+      <p id="copy-status" role="status" class="muted"></p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <a href="https://autonom.io/" class="wordmark">Autonomio</a>
+    <a href="https://opendatacommons.org/licenses/by/1-0/">Dataset · ODC-BY 1.0 ↗</a>
+  </footer>
+</body>
+</html>
