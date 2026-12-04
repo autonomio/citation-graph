@@ -108,7 +108,7 @@ async function runTrace() {
   $("#tier-chart").replaceChildren();
   $("#neighbors").replaceChildren();
   $("#trace-api").hidden = true;
-  $("#trace-status").textContent = view === "tiers" ? "Counting shortest paths…" : "Loading direct links…";
+  $("#trace-status").textContent = view === "tiers" ? "Counting distinct papers…" : "Loading direct links…";
   try {
     const result = await json(url);
     if (request !== traceRequest) return;

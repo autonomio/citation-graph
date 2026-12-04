@@ -13,6 +13,7 @@ from mcp.types import ToolAnnotations
 from pydantic import BaseModel
 from starlette.concurrency import run_in_threadpool
 
+from .data import RELEASE
 from .graph import (
     Depth, Direction, Graph, Limit, MissingPaper, Neighbor, Paper, PaperId,
     QueryLimit, Reach, Search, Summary, Year,
@@ -34,7 +35,8 @@ class RankingRow(BaseModel):
 
 
 class Ranking(BaseModel):
-    release: str = "2026-11-17"
+    release: str = RELEASE["upstream_release"]
+    dataset_revision: str = RELEASE["revision"]
     before: int = 2022
     metric: str = "branch-adjusted shortest-path credit / field-year peer benchmark"
     topic: Topic

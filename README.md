@@ -38,7 +38,7 @@ MCP exposes the snapshot summary, paper search and lookup, retained direct citat
 
 ## Research use
 
-Use `citation_count` to rank by Semantic Scholar's source citation count. The graph walk starts from a CorpusID and counts each reachable record once, at its first distance. `citing` follows newer work back from a cited seed. `cited` follows its references. The optional year screen requires known years in a compatible order. An exclusive `before` cutoff applies to the seed and each visited record.
+Use `citation_count` to rank by Semantic Scholar's source citation count. The graph walk starts from a CorpusID and counts each reachable record once, at its first distance. `citing` walks from the seed to its citing records. `cited` follows its references. The optional year screen requires known years in a compatible order. An exclusive `before` cutoff applies to the seed and each visited record.
 
 Live traversal stops with an explicit error if it exceeds 2 million visited records, 45 seconds, or the database memory budget. [Methods and archived results](research/README.md) describe the separate weighted and field-year-normalized studies, the exact-tier algorithm, known source linkage errors, and what can be reproduced from the released files.
 
@@ -46,7 +46,7 @@ Live traversal stops with an explicit error if it exceeds 2 million visited reco
 
 The derived database is ODC-BY 1.0. Follow the [dataset card](release/README.md) and [attribution notice](release/NOTICE.md) when reusing it. Cite the Hub revision and this repository revision for reproducible analysis.
 
-The application and analysis code are available under the [MIT License](LICENSE).
+The application and analysis code use the [MIT License](LICENSE). Finlandica uses the [SIL Open Font License](citation_graph/web/finlandica-OFL.txt).
 
 ## Maintain the release
 

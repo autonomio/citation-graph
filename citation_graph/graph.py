@@ -9,6 +9,8 @@ from typing import Annotated, Literal
 import duckdb
 from pydantic import BaseModel, Field
 
+from .data import RELEASE
+
 PaperId = Annotated[int, Field(gt=0, le=2**63 - 1)]
 Depth = Annotated[int, Field(ge=1, le=6)]
 Limit = Annotated[int, Field(ge=1, le=50)]
@@ -47,6 +49,7 @@ class Tier(BaseModel):
 class Reach(BaseModel):
     paper_id: int
     release: str
+    dataset_revision: str = RELEASE["revision"]
     direction: Direction
     chronological: bool
     before: int | None
@@ -54,6 +57,8 @@ class Reach(BaseModel):
 
 
 class Summary(BaseModel):
+    dataset_repo: str = RELEASE["repo"]
+    dataset_revision: str = RELEASE["revision"]
     release_id: str
     target_fraction: float
     source_edges: int
