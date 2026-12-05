@@ -1,0 +1,990 @@
+{
+  "protein": {
+    "1": [
+      {
+        "paper_id": 677129,
+        "title": "Protein measurement with the Folin phenol reagent.",
+        "year": 1951,
+        "papers": 362,
+        "branch_adjusted_credit": 12.628120129262745,
+        "peer_ratio": 13.173583393502872
+      },
+      {
+        "paper_id": 4359292,
+        "title": "A rapid and sensitive method for the quantitation of microgram quantities of protein utilizing the principle of protein-dye binding.",
+        "year": 1976,
+        "papers": 284,
+        "branch_adjusted_credit": 9.544158048483139,
+        "peer_ratio": 7.304866071105715
+      },
+      {
+        "paper_id": 221657079,
+        "title": "Gapped BLAST and PSI-BLAST: a new generation of protein database search programs.",
+        "year": 1997,
+        "papers": 230,
+        "branch_adjusted_credit": 7.706887602208438,
+        "peer_ratio": 4.713184862863849
+      },
+      {
+        "paper_id": 22555334,
+        "title": "The Protein Data Bank: a computer-based archival file for macromolecular structures.",
+        "year": 1977,
+        "papers": 122,
+        "branch_adjusted_credit": 4.03036137045669,
+        "peer_ratio": 2.1840139849270113
+      },
+      {
+        "paper_id": 6945799,
+        "title": "A simple method for displaying the hydropathic character of a protein.",
+        "year": 1982,
+        "papers": 122,
+        "branch_adjusted_credit": 3.973051506644384,
+        "peer_ratio": 2.1695420800059853
+      },
+      {
+        "paper_id": 29185760,
+        "title": "Dictionary of protein secondary structure: Pattern recognition of hydrogen‐bonded and geometrical features",
+        "year": 1983,
+        "papers": 133,
+        "branch_adjusted_credit": 4.351801821924257,
+        "peer_ratio": 2.13604808478242
+      },
+      {
+        "paper_id": 59826093,
+        "title": "A program to produce both detailed and schematic plots of protein structures",
+        "year": 1991,
+        "papers": 97,
+        "branch_adjusted_credit": 3.1988365160668524,
+        "peer_ratio": 1.8892246076126356
+      },
+      {
+        "paper_id": 46091470,
+        "title": "Improved methods for building protein models in electron density maps and the location of errors in these models.",
+        "year": 1991,
+        "papers": 83,
+        "branch_adjusted_credit": 2.7574068673111647,
+        "peer_ratio": 1.8071957249985569
+      },
+      {
+        "paper_id": 22597094,
+        "title": "The protein kinase family: conserved features and deduced phylogeny of the catalytic domains.",
+        "year": 1988,
+        "papers": 75,
+        "branch_adjusted_credit": 2.519489833971805,
+        "peer_ratio": 1.6296853913587266
+      },
+      {
+        "paper_id": 26408746,
+        "title": "The interpretation of protein structures: estimation of static accessibility.",
+        "year": 1971,
+        "papers": 84,
+        "branch_adjusted_credit": 2.7726516420091833,
+        "peer_ratio": 1.5300041427247626
+      }
+    ],
+    "2": [
+      {
+        "paper_id": 677129,
+        "title": "Protein measurement with the Folin phenol reagent.",
+        "year": 1951,
+        "papers": 1575,
+        "branch_adjusted_credit": 2.324642827117302,
+        "peer_ratio": 4.636353702869603
+      },
+      {
+        "paper_id": 4359292,
+        "title": "A rapid and sensitive method for the quantitation of microgram quantities of protein utilizing the principle of protein-dye binding.",
+        "year": 1976,
+        "papers": 1224,
+        "branch_adjusted_credit": 1.894134990696963,
+        "peer_ratio": 2.8904277957861666
+      },
+      {
+        "paper_id": 221657079,
+        "title": "Gapped BLAST and PSI-BLAST: a new generation of protein database search programs.",
+        "year": 1997,
+        "papers": 1135,
+        "branch_adjusted_credit": 2.0283316502697324,
+        "peer_ratio": 1.9809282410458904
+      },
+      {
+        "paper_id": 22555334,
+        "title": "The Protein Data Bank: a computer-based archival file for macromolecular structures.",
+        "year": 1977,
+        "papers": 1027,
+        "branch_adjusted_credit": 1.6539993546971985,
+        "peer_ratio": 1.3254423406549598
+      },
+      {
+        "paper_id": 4352495,
+        "title": "A comprehensive analysis of protein–protein interactions in Saccharomyces cerevisiae",
+        "year": 2000,
+        "papers": 541,
+        "branch_adjusted_credit": 1.0533232687526652,
+        "peer_ratio": 1.1044131767095877
+      },
+      {
+        "paper_id": 4425555,
+        "title": "Functional organization of the yeast proteome by systematic analysis of protein complexes",
+        "year": 2002,
+        "papers": 534,
+        "branch_adjusted_credit": 0.9462289384655411,
+        "peer_ratio": 1.0581104104149248
+      },
+      {
+        "paper_id": 29185760,
+        "title": "Dictionary of protein secondary structure: Pattern recognition of hydrogen‐bonded and geometrical features",
+        "year": 1983,
+        "papers": 888,
+        "branch_adjusted_credit": 1.443650043367023,
+        "peer_ratio": 0.9810169179322847
+      },
+      {
+        "paper_id": 59826093,
+        "title": "A program to produce both detailed and schematic plots of protein structures",
+        "year": 1991,
+        "papers": 691,
+        "branch_adjusted_credit": 1.0082277899208365,
+        "peer_ratio": 0.9794097199542227
+      },
+      {
+        "paper_id": 26408746,
+        "title": "The interpretation of protein structures: estimation of static accessibility.",
+        "year": 1971,
+        "papers": 829,
+        "branch_adjusted_credit": 1.1240798820622233,
+        "peer_ratio": 0.9073487073157717
+      },
+      {
+        "paper_id": 38641622,
+        "title": "Some factors in the interpretation of protein denaturation.",
+        "year": 1959,
+        "papers": 352,
+        "branch_adjusted_credit": 0.46144543323457765,
+        "peer_ratio": 0.8955903038338257
+      }
+    ],
+    "3": [
+      {
+        "paper_id": 677129,
+        "title": "Protein measurement with the Folin phenol reagent.",
+        "year": 1951,
+        "papers": 3692,
+        "branch_adjusted_credit": 0.20013928513057336,
+        "peer_ratio": 1.0306532661774792
+      },
+      {
+        "paper_id": 4359292,
+        "title": "A rapid and sensitive method for the quantitation of microgram quantities of protein utilizing the principle of protein-dye binding.",
+        "year": 1976,
+        "papers": 2689,
+        "branch_adjusted_credit": 0.17823336721866415,
+        "peer_ratio": 0.6208766342898409
+      },
+      {
+        "paper_id": 22555334,
+        "title": "The Protein Data Bank: a computer-based archival file for macromolecular structures.",
+        "year": 1977,
+        "papers": 2852,
+        "branch_adjusted_credit": 0.23417631215149182,
+        "peer_ratio": 0.46889142447795923
+      },
+      {
+        "paper_id": 221657079,
+        "title": "Gapped BLAST and PSI-BLAST: a new generation of protein database search programs.",
+        "year": 1997,
+        "papers": 1905,
+        "branch_adjusted_credit": 0.17401771392419849,
+        "peer_ratio": 0.4344787187747247
+      },
+      {
+        "paper_id": 4352495,
+        "title": "A comprehensive analysis of protein–protein interactions in Saccharomyces cerevisiae",
+        "year": 2000,
+        "papers": 1092,
+        "branch_adjusted_credit": 0.12254469539810006,
+        "peer_ratio": 0.3657408278936868
+      },
+      {
+        "paper_id": 26408746,
+        "title": "The interpretation of protein structures: estimation of static accessibility.",
+        "year": 1971,
+        "papers": 2894,
+        "branch_adjusted_credit": 0.16897967976410577,
+        "peer_ratio": 0.36361932499877614
+      },
+      {
+        "paper_id": 38641622,
+        "title": "Some factors in the interpretation of protein denaturation.",
+        "year": 1959,
+        "papers": 1381,
+        "branch_adjusted_credit": 0.07044050178307641,
+        "peer_ratio": 0.34452459511061095
+      },
+      {
+        "paper_id": 29185760,
+        "title": "Dictionary of protein secondary structure: Pattern recognition of hydrogen‐bonded and geometrical features",
+        "year": 1983,
+        "papers": 2242,
+        "branch_adjusted_credit": 0.15788049218156253,
+        "peer_ratio": 0.2898565010198883
+      },
+      {
+        "paper_id": 4320733,
+        "title": "A novel genetic system to detect proteinprotein interactions",
+        "year": 1989,
+        "papers": 1647,
+        "branch_adjusted_credit": 0.12248949676212782,
+        "peer_ratio": 0.28562816433540245
+      },
+      {
+        "paper_id": 59826093,
+        "title": "A program to produce both detailed and schematic plots of protein structures",
+        "year": 1991,
+        "papers": 2097,
+        "branch_adjusted_credit": 0.12306734984080647,
+        "peer_ratio": 0.2834722341203068
+      }
+    ],
+    "4": [
+      {
+        "paper_id": 677129,
+        "title": "Protein measurement with the Folin phenol reagent.",
+        "year": 1951,
+        "papers": 6499,
+        "branch_adjusted_credit": 0.01617019346032466,
+        "peer_ratio": 0.2218550897945027
+      },
+      {
+        "paper_id": 38641622,
+        "title": "Some factors in the interpretation of protein denaturation.",
+        "year": 1959,
+        "papers": 3663,
+        "branch_adjusted_credit": 0.009124206039152939,
+        "peer_ratio": 0.1176112048434409
+      },
+      {
+        "paper_id": 4359292,
+        "title": "A rapid and sensitive method for the quantitation of microgram quantities of protein utilizing the principle of protein-dye binding.",
+        "year": 1976,
+        "papers": 4506,
+        "branch_adjusted_credit": 0.012975911638669966,
+        "peer_ratio": 0.11288753041867587
+      },
+      {
+        "paper_id": 22555334,
+        "title": "The Protein Data Bank: a computer-based archival file for macromolecular structures.",
+        "year": 1977,
+        "papers": 3651,
+        "branch_adjusted_credit": 0.014631922703620789,
+        "peer_ratio": 0.08569197386644219
+      },
+      {
+        "paper_id": 26408746,
+        "title": "The interpretation of protein structures: estimation of static accessibility.",
+        "year": 1971,
+        "papers": 4677,
+        "branch_adjusted_credit": 0.013749351725867158,
+        "peer_ratio": 0.07570559239308591
+      },
+      {
+        "paper_id": 22597094,
+        "title": "The protein kinase family: conserved features and deduced phylogeny of the catalytic domains.",
+        "year": 1988,
+        "papers": 3066,
+        "branch_adjusted_credit": 0.010545486834880352,
+        "peer_ratio": 0.060081683265661774
+      },
+      {
+        "paper_id": 36047689,
+        "title": "The anatomy and taxonomy of protein structure.",
+        "year": 1981,
+        "papers": 3570,
+        "branch_adjusted_credit": 0.008550111205602917,
+        "peer_ratio": 0.05962670857760807
+      },
+      {
+        "paper_id": 6945799,
+        "title": "A simple method for displaying the hydropathic character of a protein.",
+        "year": 1982,
+        "papers": 3649,
+        "branch_adjusted_credit": 0.007632122898297593,
+        "peer_ratio": 0.05110907759654586
+      },
+      {
+        "paper_id": 221657079,
+        "title": "Gapped BLAST and PSI-BLAST: a new generation of protein database search programs.",
+        "year": 1997,
+        "papers": 1652,
+        "branch_adjusted_credit": 0.00686113721071256,
+        "peer_ratio": 0.050042283343215914
+      },
+      {
+        "paper_id": 10151090,
+        "title": "Principles that govern the folding of protein chains.",
+        "year": 1973,
+        "papers": 2366,
+        "branch_adjusted_credit": 0.005795662608935353,
+        "peer_ratio": 0.04999934133823043
+      }
+    ],
+    "5": [
+      {
+        "paper_id": 677129,
+        "title": "Protein measurement with the Folin phenol reagent.",
+        "year": 1951,
+        "papers": 8057,
+        "branch_adjusted_credit": 0.0009769268273283275,
+        "peer_ratio": 0.037109141685188723
+      },
+      {
+        "paper_id": 38641622,
+        "title": "Some factors in the interpretation of protein denaturation.",
+        "year": 1959,
+        "papers": 5601,
+        "branch_adjusted_credit": 0.0005793673106702689,
+        "peer_ratio": 0.020897339428399817
+      },
+      {
+        "paper_id": 4359292,
+        "title": "A rapid and sensitive method for the quantitation of microgram quantities of protein utilizing the principle of protein-dye binding.",
+        "year": 1976,
+        "papers": 5640,
+        "branch_adjusted_credit": 0.0007198562505572363,
+        "peer_ratio": 0.01667851073250024
+      },
+      {
+        "paper_id": 102213285,
+        "title": "The Thermodynamics of Protein Denaturation. I. The Denaturation of Chymotrypsinogen",
+        "year": 1964,
+        "papers": 3868,
+        "branch_adjusted_credit": 0.0002426422549203634,
+        "peer_ratio": 0.010911222580131722
+      },
+      {
+        "paper_id": 26408746,
+        "title": "The interpretation of protein structures: estimation of static accessibility.",
+        "year": 1971,
+        "papers": 4574,
+        "branch_adjusted_credit": 0.0005876339358411089,
+        "peer_ratio": 0.010224534773494177
+      },
+      {
+        "paper_id": 6945799,
+        "title": "A simple method for displaying the hydropathic character of a protein.",
+        "year": 1982,
+        "papers": 5534,
+        "branch_adjusted_credit": 0.00048030626982511305,
+        "peer_ratio": 0.008425569702743777
+      },
+      {
+        "paper_id": 4079470,
+        "title": "Structural invariants in protein folding",
+        "year": 1975,
+        "papers": 3900,
+        "branch_adjusted_credit": 0.00041821154597681176,
+        "peer_ratio": 0.008360424067552174
+      },
+      {
+        "paper_id": 22555334,
+        "title": "The Protein Data Bank: a computer-based archival file for macromolecular structures.",
+        "year": 1977,
+        "papers": 3543,
+        "branch_adjusted_credit": 0.00039478147659562324,
+        "peer_ratio": 0.008249655761539824
+      },
+      {
+        "paper_id": 93997550,
+        "title": "Refinement of the model of a protein: rubredoxin at 1.5 Å resolution",
+        "year": 1973,
+        "papers": 4579,
+        "branch_adjusted_credit": 0.0003404901401961029,
+        "peer_ratio": 0.008086741249213672
+      },
+      {
+        "paper_id": 5614964,
+        "title": "The interpretation of protein structures: total volume, group volume distributions and packing density.",
+        "year": 1974,
+        "papers": 3951,
+        "branch_adjusted_credit": 0.0002935323878794975,
+        "peer_ratio": 0.007795215421018713
+      }
+    ],
+    "6": [
+      {
+        "paper_id": 677129,
+        "title": "Protein measurement with the Folin phenol reagent.",
+        "year": 1951,
+        "papers": 6128,
+        "branch_adjusted_credit": 3.420259216836989e-05,
+        "peer_ratio": 0.003978861465007055
+      },
+      {
+        "paper_id": 43301426,
+        "title": "The Anti-diabetic Drugs Rosiglitazone and Metformin Stimulate AMP-activated Protein Kinase through Distinct Signaling Pathways*",
+        "year": 2002,
+        "papers": 215,
+        "branch_adjusted_credit": 5.706774823017054e-06,
+        "peer_ratio": 0.0023409112424807458
+      },
+      {
+        "paper_id": 38641622,
+        "title": "Some factors in the interpretation of protein denaturation.",
+        "year": 1959,
+        "papers": 5768,
+        "branch_adjusted_credit": 1.9716948375167012e-05,
+        "peer_ratio": 0.0021634610527238103
+      },
+      {
+        "paper_id": 4359292,
+        "title": "A rapid and sensitive method for the quantitation of microgram quantities of protein utilizing the principle of protein-dye binding.",
+        "year": 1976,
+        "papers": 4479,
+        "branch_adjusted_credit": 2.4213104148737045e-05,
+        "peer_ratio": 0.0016440684631639825
+      },
+      {
+        "paper_id": 102213285,
+        "title": "The Thermodynamics of Protein Denaturation. I. The Denaturation of Chymotrypsinogen",
+        "year": 1964,
+        "papers": 4647,
+        "branch_adjusted_credit": 1.201579661953408e-05,
+        "peer_ratio": 0.0016182292304834187
+      },
+      {
+        "paper_id": 95608905,
+        "title": "The Chemistry of Protein Denaturation.",
+        "year": 1944,
+        "papers": 4476,
+        "branch_adjusted_credit": 5.772270565351622e-06,
+        "peer_ratio": 0.001424918562296174
+      },
+      {
+        "paper_id": 29697694,
+        "title": "The role of cyclic-AMP-dependent protein kinase in the regulation of glycogen metabolism in mammalian skeletal muscle.",
+        "year": 1978,
+        "papers": 3535,
+        "branch_adjusted_credit": 2.2856053386597605e-05,
+        "peer_ratio": 0.00139125478106037
+      },
+      {
+        "paper_id": 93997550,
+        "title": "Refinement of the model of a protein: rubredoxin at 1.5 Å resolution",
+        "year": 1973,
+        "papers": 5106,
+        "branch_adjusted_credit": 1.690936532547887e-05,
+        "peer_ratio": 0.0011951433386857598
+      },
+      {
+        "paper_id": 1660812,
+        "title": "Purification and properties of rabbit skeletal muscle adenosine 3',5'-monophosphate-dependent protein kinases.",
+        "year": 1971,
+        "papers": 3662,
+        "branch_adjusted_credit": 1.637613918682361e-05,
+        "peer_ratio": 0.001151767256289048
+      },
+      {
+        "paper_id": 26408746,
+        "title": "The interpretation of protein structures: estimation of static accessibility.",
+        "year": 1971,
+        "papers": 3511,
+        "branch_adjusted_credit": 1.689984019989372e-05,
+        "peer_ratio": 0.0011106080591212636
+      }
+    ]
+  },
+  "vaccine": {
+    "1": [
+      {
+        "paper_id": 228087117,
+        "title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine",
+        "year": 2020,
+        "papers": 88,
+        "branch_adjusted_credit": 3.0052060202104434,
+        "peer_ratio": 3.5506735747106646
+      },
+      {
+        "paper_id": 232048126,
+        "title": "BNT162b2 mRNA Covid-19 Vaccine in a Nationwide Mass Vaccination Setting",
+        "year": 2021,
+        "papers": 27,
+        "branch_adjusted_credit": 0.8689061592940903,
+        "peer_ratio": 2.6581775845857676
+      },
+      {
+        "paper_id": 35826307,
+        "title": "Vaccine hesitancy: Definition, scope and determinants.",
+        "year": 2015,
+        "papers": 67,
+        "branch_adjusted_credit": 2.170378770404468,
+        "peer_ratio": 2.317416018668007
+      },
+      {
+        "paper_id": 229931445,
+        "title": "Efficacy and Safety of the mRNA-1273 SARS-CoV-2 Vaccine",
+        "year": 2020,
+        "papers": 58,
+        "branch_adjusted_credit": 1.9609308203547478,
+        "peer_ratio": 2.3168545513501075
+      },
+      {
+        "paper_id": 232231805,
+        "title": "Immunogenicity of a Single Dose of SARS-CoV-2 Messenger RNA Vaccine in Solid Organ Transplant Recipients.",
+        "year": 2021,
+        "papers": 17,
+        "branch_adjusted_credit": 0.6471591728131973,
+        "peer_ratio": 1.9798041346935222
+      },
+      {
+        "paper_id": 205595059,
+        "title": "Understanding vaccine hesitancy around vaccines and vaccination from a global perspective: a systematic review of published literature, 2007-2012.",
+        "year": 2014,
+        "papers": 60,
+        "branch_adjusted_credit": 1.9912786614122038,
+        "peer_ratio": 1.9776016315463014
+      },
+      {
+        "paper_id": 220530436,
+        "title": "An mRNA Vaccine against SARS-CoV-2 — Preliminary Report",
+        "year": 2020,
+        "papers": 44,
+        "branch_adjusted_credit": 1.447835474427522,
+        "peer_ratio": 1.7106285309579174
+      },
+      {
+        "paper_id": 232196087,
+        "title": "Antibody Responses in Seropositive Persons after a Single Dose of SARS-CoV-2 mRNA Vaccine",
+        "year": 2021,
+        "papers": 15,
+        "branch_adjusted_credit": 0.5489167490627446,
+        "peer_ratio": 1.6792586662611337
+      },
+      {
+        "paper_id": 233374476,
+        "title": "COVID-19 vaccine coverage in health-care workers in England and effectiveness of BNT162b2 mRNA vaccine against infection (SIREN): a prospective, multicentre, cohort study",
+        "year": 2021,
+        "papers": 15,
+        "branch_adjusted_credit": 0.535348523998714,
+        "peer_ratio": 1.6377504419931392
+      },
+      {
+        "paper_id": 231613924,
+        "title": "High Rates of COVID-19 Vaccine Hesitancy and Its Association with Conspiracy Beliefs: A Study in Jordan and Kuwait among Other Arab Countries",
+        "year": 2021,
+        "papers": 12,
+        "branch_adjusted_credit": 0.5159006026653086,
+        "peer_ratio": 1.5782549164956055
+      }
+    ],
+    "2": [
+      {
+        "paper_id": 205595059,
+        "title": "Understanding vaccine hesitancy around vaccines and vaccination from a global perspective: a systematic review of published literature, 2007-2012.",
+        "year": 2014,
+        "papers": 223,
+        "branch_adjusted_credit": 0.3942156306368026,
+        "peer_ratio": 1.4971286537907418
+      },
+      {
+        "paper_id": 35826307,
+        "title": "Vaccine hesitancy: Definition, scope and determinants.",
+        "year": 2015,
+        "papers": 167,
+        "branch_adjusted_credit": 0.2930868521847301,
+        "peer_ratio": 1.3589071985605234
+      },
+      {
+        "paper_id": 232048126,
+        "title": "BNT162b2 mRNA Covid-19 Vaccine in a Nationwide Mass Vaccination Setting",
+        "year": 2021,
+        "papers": 49,
+        "branch_adjusted_credit": 0.07669095029128094,
+        "peer_ratio": 1.0642962656681254
+      },
+      {
+        "paper_id": 228087117,
+        "title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine",
+        "year": 2020,
+        "papers": 143,
+        "branch_adjusted_credit": 0.28201700916963035,
+        "peer_ratio": 0.958364507770655
+      },
+      {
+        "paper_id": 199434920,
+        "title": "Anti-Vaccine Decision-Making and Measles Resurgence in the United States",
+        "year": 2019,
+        "papers": 53,
+        "branch_adjusted_credit": 0.03576772262184138,
+        "peer_ratio": 0.8129645573023739
+      },
+      {
+        "paper_id": 220530436,
+        "title": "An mRNA Vaccine against SARS-CoV-2 — Preliminary Report",
+        "year": 2020,
+        "papers": 152,
+        "branch_adjusted_credit": 0.23131765254279468,
+        "peer_ratio": 0.7860753820153329
+      },
+      {
+        "paper_id": 229931445,
+        "title": "Efficacy and Safety of the mRNA-1273 SARS-CoV-2 Vaccine",
+        "year": 2020,
+        "papers": 125,
+        "branch_adjusted_credit": 0.22234031089827694,
+        "peer_ratio": 0.7555681242028713
+      },
+      {
+        "paper_id": 231956449,
+        "title": "Early rate reductions of SARS-CoV-2 infection and COVID-19 in BNT162b2 vaccine recipients",
+        "year": 2021,
+        "papers": 41,
+        "branch_adjusted_credit": 0.05394355918013073,
+        "peer_ratio": 0.7486141242767711
+      },
+      {
+        "paper_id": 27120768,
+        "title": "The State of Vaccine Confidence 2016: Global Insights Through a 67-Country Survey",
+        "year": 2016,
+        "papers": 103,
+        "branch_adjusted_credit": 0.12612369704891443,
+        "peer_ratio": 0.7340989989097255
+      },
+      {
+        "paper_id": 222421342,
+        "title": "Safety and Immunogenicity of Two RNA-Based Covid-19 Vaccine Candidates",
+        "year": 2020,
+        "papers": 145,
+        "branch_adjusted_credit": 0.2113240924842077,
+        "peer_ratio": 0.7181322519163766
+      }
+    ],
+    "3": [
+      {
+        "paper_id": 199379218,
+        "title": "Recent Advances in the Vaccine Development Against Middle East Respiratory Syndrome-Coronavirus",
+        "year": 2019,
+        "papers": 113,
+        "branch_adjusted_credit": 0.0035605356758551653,
+        "peer_ratio": 1.0902015592450875
+      },
+      {
+        "paper_id": 199434920,
+        "title": "Anti-Vaccine Decision-Making and Measles Resurgence in the United States",
+        "year": 2019,
+        "papers": 77,
+        "branch_adjusted_credit": 0.002564894460822269,
+        "peer_ratio": 0.7853458566500462
+      },
+      {
+        "paper_id": 53719804,
+        "title": "The state of vaccine confidence.",
+        "year": 2018,
+        "papers": 80,
+        "branch_adjusted_credit": 0.0033217864307883834,
+        "peer_ratio": 0.5607109836582274
+      },
+      {
+        "paper_id": 198966465,
+        "title": "Safety and immunogenicity of an anti-Middle East respiratory syndrome coronavirus DNA vaccine: a phase 1, open-label, single-arm, dose-escalation trial",
+        "year": 2019,
+        "papers": 113,
+        "branch_adjusted_credit": 0.0014136104932259775,
+        "peer_ratio": 0.4328338497858285
+      },
+      {
+        "paper_id": 205595059,
+        "title": "Understanding vaccine hesitancy around vaccines and vaccination from a global perspective: a systematic review of published literature, 2007-2012.",
+        "year": 2014,
+        "papers": 167,
+        "branch_adjusted_credit": 0.01662279204961497,
+        "peer_ratio": 0.4086878967413276
+      },
+      {
+        "paper_id": 4630471,
+        "title": "The vaccine hesitancy scale: Psychometric properties and validation.",
+        "year": 2018,
+        "papers": 62,
+        "branch_adjusted_credit": 0.0021346872059052795,
+        "peer_ratio": 0.3603309809239311
+      },
+      {
+        "paper_id": 53275392,
+        "title": "Social media use and influenza vaccine uptake among White and African American adults",
+        "year": 2018,
+        "papers": 64,
+        "branch_adjusted_credit": 0.0019124431636639236,
+        "peer_ratio": 0.32281662588222076
+      },
+      {
+        "paper_id": 27120768,
+        "title": "The State of Vaccine Confidence 2016: Global Insights Through a 67-Country Survey",
+        "year": 2016,
+        "papers": 110,
+        "branch_adjusted_credit": 0.006347478375791095,
+        "peer_ratio": 0.31615680236649746
+      },
+      {
+        "paper_id": 52078349,
+        "title": "Weaponized Health Communication: Twitter Bots and Russian Trolls Amplify the Vaccine Debate",
+        "year": 2018,
+        "papers": 74,
+        "branch_adjusted_credit": 0.0017638145165898094,
+        "peer_ratio": 0.2977284040362007
+      },
+      {
+        "paper_id": 35826307,
+        "title": "Vaccine hesitancy: Definition, scope and determinants.",
+        "year": 2015,
+        "papers": 108,
+        "branch_adjusted_credit": 0.00823222014848762,
+        "peer_ratio": 0.2874222417138447
+      }
+    ],
+    "4": [
+      {
+        "paper_id": 198966465,
+        "title": "Safety and immunogenicity of an anti-Middle East respiratory syndrome coronavirus DNA vaccine: a phase 1, open-label, single-arm, dose-escalation trial",
+        "year": 2019,
+        "papers": 179,
+        "branch_adjusted_credit": 0.00014732116662110218,
+        "peer_ratio": 0.3835815776460275
+      },
+      {
+        "paper_id": 52298495,
+        "title": "New Vaccine Technologies to Combat Outbreak Situations",
+        "year": 2018,
+        "papers": 152,
+        "branch_adjusted_credit": 0.00013090034259668533,
+        "peer_ratio": 0.3180443293051997
+      },
+      {
+        "paper_id": 199379218,
+        "title": "Recent Advances in the Vaccine Development Against Middle East Respiratory Syndrome-Coronavirus",
+        "year": 2019,
+        "papers": 193,
+        "branch_adjusted_credit": 0.00037328057619907476,
+        "peer_ratio": 0.2946114335814084
+      },
+      {
+        "paper_id": 53719804,
+        "title": "The state of vaccine confidence.",
+        "year": 2018,
+        "papers": 55,
+        "branch_adjusted_credit": 0.00010031144200194029,
+        "peer_ratio": 0.24372346672492518
+      },
+      {
+        "paper_id": 73185008,
+        "title": "A Monovalent Chimpanzee Adenovirus Ebola Vaccine Boosted with MVA",
+        "year": 2015,
+        "papers": 186,
+        "branch_adjusted_credit": 0.0005767854140875749,
+        "peer_ratio": 0.19498932948929165
+      },
+      {
+        "paper_id": 8888258,
+        "title": "ZIKA-001: Safety and Immunogenicity of an Engineered DNA Vaccine against Zika virus infection",
+        "year": 2017,
+        "papers": 175,
+        "branch_adjusted_credit": 0.00013048935628195697,
+        "peer_ratio": 0.15816705748750315
+      },
+      {
+        "paper_id": 3472399,
+        "title": "Exploring Racial Influences on Flu Vaccine Attitudes and Behavior: Results of a National Survey of African American and White Adults",
+        "year": 2017,
+        "papers": 90,
+        "branch_adjusted_credit": 0.00011941640840619468,
+        "peer_ratio": 0.14474546025441154
+      },
+      {
+        "paper_id": 146239381,
+        "title": "Neoliberal Mothering and Vaccine Refusal",
+        "year": 2014,
+        "papers": 92,
+        "branch_adjusted_credit": 0.00011758388793398636,
+        "peer_ratio": 0.13452045059498832
+      },
+      {
+        "paper_id": 53275392,
+        "title": "Social media use and influenza vaccine uptake among White and African American adults",
+        "year": 2018,
+        "papers": 52,
+        "branch_adjusted_credit": 5.2339917303946494e-05,
+        "peer_ratio": 0.12716860448648515
+      },
+      {
+        "paper_id": 199434920,
+        "title": "Anti-Vaccine Decision-Making and Measles Resurgence in the United States",
+        "year": 2019,
+        "papers": 39,
+        "branch_adjusted_credit": 4.621690898034739e-05,
+        "peer_ratio": 0.12033542271762848
+      }
+    ],
+    "5": [
+      {
+        "paper_id": 8888258,
+        "title": "ZIKA-001: Safety and Immunogenicity of an Engineered DNA Vaccine against Zika virus infection",
+        "year": 2017,
+        "papers": 151,
+        "branch_adjusted_credit": 7.288397896848344e-06,
+        "peer_ratio": 0.1254252422291816
+      },
+      {
+        "paper_id": 46708196,
+        "title": "Protective Efficacy of Multiple Vaccine Platforms Against Zika Virus Challenge in Rhesus Monkeys",
+        "year": 2016,
+        "papers": 237,
+        "branch_adjusted_credit": 1.5590720248448066e-05,
+        "peer_ratio": 0.1050135455482082
+      },
+      {
+        "paper_id": 198966465,
+        "title": "Safety and immunogenicity of an anti-Middle East respiratory syndrome coronavirus DNA vaccine: a phase 1, open-label, single-arm, dose-escalation trial",
+        "year": 2019,
+        "papers": 85,
+        "branch_adjusted_credit": 5.6093975723176265e-06,
+        "peer_ratio": 0.08326539270961371
+      },
+      {
+        "paper_id": 73185008,
+        "title": "A Monovalent Chimpanzee Adenovirus Ebola Vaccine Boosted with MVA",
+        "year": 2015,
+        "papers": 91,
+        "branch_adjusted_credit": 2.165908233350216e-05,
+        "peer_ratio": 0.08109434701767029
+      },
+      {
+        "paper_id": 52298495,
+        "title": "New Vaccine Technologies to Combat Outbreak Situations",
+        "year": 2018,
+        "papers": 94,
+        "branch_adjusted_credit": 2.7460494284494456e-06,
+        "peer_ratio": 0.0644404651103883
+      },
+      {
+        "paper_id": 4450687,
+        "title": "Vaccine Protection Against Zika Virus from Brazil",
+        "year": 2016,
+        "papers": 241,
+        "branch_adjusted_credit": 8.785296073265549e-06,
+        "peer_ratio": 0.05917462917957248
+      },
+      {
+        "paper_id": 199379218,
+        "title": "Recent Advances in the Vaccine Development Against Middle East Respiratory Syndrome-Coronavirus",
+        "year": 2019,
+        "papers": 139,
+        "branch_adjusted_credit": 2.1613065518084693e-05,
+        "peer_ratio": 0.04858899578094123
+      },
+      {
+        "paper_id": 206653531,
+        "title": "Rapid Development of a DNA Vaccine for Zika Virus",
+        "year": 2016,
+        "papers": 193,
+        "branch_adjusted_credit": 6.180579131641868e-06,
+        "peer_ratio": 0.04163018242980697
+      },
+      {
+        "paper_id": 16262651,
+        "title": "Evaluation of candidate vaccine approaches for MERS-CoV",
+        "year": 2015,
+        "papers": 236,
+        "branch_adjusted_credit": 9.768648683783335e-06,
+        "peer_ratio": 0.03657505770828945
+      },
+      {
+        "paper_id": 40830730,
+        "title": "Efficacy and effectiveness of an rVSV-vectored vaccine expressing Ebola surface glycoprotein: interim results from the Guinea ring vaccination cluster-randomised trial.",
+        "year": 2015,
+        "papers": 135,
+        "branch_adjusted_credit": 8.002496743445537e-06,
+        "peer_ratio": 0.029962361190018886
+      }
+    ],
+    "6": [
+      {
+        "paper_id": 4450687,
+        "title": "Vaccine Protection Against Zika Virus from Brazil",
+        "year": 2016,
+        "papers": 169,
+        "branch_adjusted_credit": 4.94729343525179e-07,
+        "peer_ratio": 0.042219741080833054
+      },
+      {
+        "paper_id": 46708196,
+        "title": "Protective Efficacy of Multiple Vaccine Platforms Against Zika Virus Challenge in Rhesus Monkeys",
+        "year": 2016,
+        "papers": 75,
+        "branch_adjusted_credit": 2.9715608628021887e-07,
+        "peer_ratio": 0.025359023448961873
+      },
+      {
+        "paper_id": 8888258,
+        "title": "ZIKA-001: Safety and Immunogenicity of an Engineered DNA Vaccine against Zika virus infection",
+        "year": 2017,
+        "papers": 46,
+        "branch_adjusted_credit": 1.0103627167984731e-07,
+        "peer_ratio": 0.016516470664724045
+      },
+      {
+        "paper_id": 16262651,
+        "title": "Evaluation of candidate vaccine approaches for MERS-CoV",
+        "year": 2015,
+        "papers": 96,
+        "branch_adjusted_credit": 2.230413097587894e-07,
+        "peer_ratio": 0.01048486483251466
+      },
+      {
+        "paper_id": 206653531,
+        "title": "Rapid Development of a DNA Vaccine for Zika Virus",
+        "year": 2016,
+        "papers": 50,
+        "branch_adjusted_credit": 1.1594405424499751e-07,
+        "peer_ratio": 0.009894557527568045
+      },
+      {
+        "paper_id": 73185008,
+        "title": "A Monovalent Chimpanzee Adenovirus Ebola Vaccine Boosted with MVA",
+        "year": 2015,
+        "papers": 16,
+        "branch_adjusted_credit": 1.437313378908484e-07,
+        "peer_ratio": 0.006756612268874338
+      },
+      {
+        "paper_id": 20712490,
+        "title": "Chimpanzee adenovirus vaccine generates acute and durable protective immunity against ebolavirus challenge",
+        "year": 2014,
+        "papers": 79,
+        "branch_adjusted_credit": 2.980877751202091e-07,
+        "peer_ratio": 0.006139556476161082
+      },
+      {
+        "paper_id": 205067236,
+        "title": "Emergency Postexposure Vaccination With Vesicular Stomatitis Virus–Vectored Ebola Vaccine After Needlestick",
+        "year": 2015,
+        "papers": 54,
+        "branch_adjusted_credit": 9.653399627354749e-08,
+        "peer_ratio": 0.004537930232588824
+      },
+      {
+        "paper_id": 23886233,
+        "title": "Strategies for addressing vaccine hesitancy - A systematic review.",
+        "year": 2015,
+        "papers": 20,
+        "branch_adjusted_credit": 5.4116598960728504e-08,
+        "peer_ratio": 0.002543946795830192
+      },
+      {
+        "paper_id": 199379218,
+        "title": "Recent Advances in the Vaccine Development Against Middle East Respiratory Syndrome-Coronavirus",
+        "year": 2019,
+        "papers": 37,
+        "branch_adjusted_credit": 1.6677791138545098e-07,
+        "peer_ratio": 0.002455699405826002
+      }
+    ]
+  }
+}

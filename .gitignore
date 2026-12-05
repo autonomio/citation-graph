@@ -1,0 +1,9 @@
+/data/
+/citation-graph.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+*.incomplete
+__pycache__/
+.venv/
+.pytest_cache/
+/.citation-build-*/
